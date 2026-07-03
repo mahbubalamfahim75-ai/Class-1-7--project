@@ -1,0 +1,319 @@
+/* All Common css start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    
+}
+
+/* All Common css end */
+
+.banner{
+    height: 95vh; 
+    background: url(../images/ChatGPT\ Image\ Jun\ 23\,\ 2026\,\ 02_13_55\ PM.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.headerPart{
+    padding: 20px 0;
+    background-color: rgba(77, 31, 82, 0.5);
+    width: 80%;
+    border-radius: 20px;
+    margin: 0 auto;
+}
+.mainflex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    width: 20%;
+}
+.menu{
+    width: 80%;
+}
+.menu ul{
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+
+}
+ ul li a{
+    color: #fff;
+    font-size: 36px;
+    text-transform: uppercase;
+    transition: 0.4s;
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+}
+.menu ul li a:hover{
+    color: chocolate;
+}
+
+.project{
+    text-align:center;
+    padding:60px 0;
+}
+
+.project h3{
+    color:purple;
+}
+
+.project h2{
+    margin:10px 0 30px;
+}
+
+.main-card{
+    width:1200px;
+    margin:auto;
+}
+
+.card{
+    width:260px;
+    height:380px;
+    background:#fff;
+    display:inline-block;
+    margin:10px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+    vertical-align:top;
+}
+.card i{
+    font-size: 60px;
+}
+.card h3{
+    color:purple;
+    margin:10px 0;
+    font-size: 25px;
+}
+.card p{
+    font-size: 20px;
+    color:rgb(199, 64, 87);
+    margin:10px 0;
+}
+.view-project a{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: purple;
+    color: #fff;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+.view-project a:hover{
+    background-color: chocolate;
+}
+
+.expertise{
+    width: 600px;
+    margin: 100px auto;
+}
+.expertise h2{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.skill{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.skill h3{
+    margin: 0;
+}
+.bar{
+    width: 100%;
+    height: 10px;
+    background: #dddddd;
+    margin-top: 10px;
+    border-radius: 20px;
+}
+
+.web{
+    width: 85%;
+    height: 10px;
+    background: purple;
+    border-radius: 20px;
+}
+
+.network{
+    width: 80%;
+    height: 10px;
+    background: purple;
+    border-radius: 20px;
+}
+
+.reverse{
+    width: 75%;
+    height: 10px;
+    background: purple;
+    border-radius: 20px;
+}
+
+.digital{
+    width: 70%;
+    height: 10px;
+    background: purple;
+    border-radius: 20px;
+}
+
+.contect{
+    width:100%;
+    padding: 100px 0;
+    margin: 0 auto;
+    background-color: #290e46;
+    position: relative;
+    
+}
+
+.contect h2{
+    color: #fff;
+    margin: 10px 50px 50px;
+    font-size: 50px;
+}
+.contect h3{
+    color: #e32ead;
+    margin: 10px 50px 50px;
+    font-size: 30px;
+}
+.contect h3::before{
+    content: "";
+    display: block;
+    width: 50px;
+    height: 5px;
+    background-color: #e32ead;
+    top: 10px;
+    left: 5px;
+}
+.contect h3::after{
+    content: "";
+    display: block;
+    width: 50px;
+    height: 5px;
+    background-color: #e32ead;
+    top: 10px;
+    left: 30px;
+}
+.talk{
+    width: 200px;
+    height: 50px;
+    background-color: #e32ead;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.4s;
+    position: absolute;
+    top: 75%;
+    left: 4%;
+}
+.talk:hover{
+    background-color: #fff;
+    color: #e32ead;
+}
+.talk i{
+    margin-left: 10px;
+    font-size: 30px;
+}
+.email{
+    width: 300px;
+    height: 50px;
+    background-color: #e32ead;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.4s;
+    position: absolute;
+    top: 75%;
+    left: 40%;
+}
+.email:hover{
+    background-color: #fff;
+    color: #e32ead;
+}
+.email i{
+    margin-left: 10px;
+    font-size: 30px;
+}
+.phone{
+    width: 300px;
+    height: 50px;
+    background-color: #e32ead;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.4s;
+    position: absolute;
+    top: 75%;
+    left: 60%;
+}
+.phone:hover{
+    background-color: #fff;
+    color: #e32ead;
+}
+.phone i{
+    margin-left: 10px;
+    font-size: 30px;
+}
+.github{
+    width: 300px;
+    height: 50px;
+    background-color: #e32ead;
+    position: absolute;
+    top: 75%;
+    left: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.4s;
+}
+.github:hover{
+    background-color: #fff;
+    color: #e32ead;
+}
+.github i{
+    margin-left: 10px;
+    font-size: 30px;
+}
+.footer{
+    width: 100%;
+    height: 100px;
+    background-color: #7703f3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.footer p{
+    color: #fff;
+    font-size: 30px;
+}
+.footer p i{
+    color: #e32ead;
+    font-size: 40px;
+}
